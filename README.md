@@ -1,7 +1,7 @@
 <div align="center">
   <samp>
     <p>
-      I like doing big coding and playing video games
+      I like coding and playing video games
     </p>
   </samp>
 
