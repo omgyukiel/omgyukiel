@@ -15,8 +15,6 @@
 
   <p>
     <samp>
-      <a href="https://discord.com/users/1120221068905414717">discord</a>
-      .
       <a href="https://www.kennylevu.com">kennylevu.com</a>
     </samp>
   </p>
